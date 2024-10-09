@@ -37,6 +37,7 @@ Answer:
 Yes, Django signals run within the same database transaction as the code that sends them. This means that if a signal handler throws an exception, the transaction that triggered the signal will roll back, and no changes will be saved to the database.
 
 an example:
-![Uploading Do Django signals run in the same database transaction as the caller.png…]()
+
+![Do Django signals run in the same database transaction as the caller](https://github.com/user-attachments/assets/41db9563-53b3-4f31-828b-b402c3722d5a)
 
 In this case, the exception raised in the signal handler will cause the transaction to roll back, and no new user will be created.
