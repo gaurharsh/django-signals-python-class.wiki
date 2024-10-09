@@ -41,3 +41,16 @@ an example:
 ![Do Django signals run in the same database transaction as the caller](https://github.com/user-attachments/assets/41db9563-53b3-4f31-828b-b402c3722d5a)
 
 In this case, the exception raised in the signal handler will cause the transaction to roll back, and no new user will be created.
+
+
+**Topic: Custom Classes in Python**
+
+**Question 4:  You are tasked with creating a Rectangle class with the following requirements:
+
+An instance of the Rectangle class requires length:int and width:int to be initialized.
+We can iterate over an instance of the Rectangle class 
+When an instance of the Rectangle class is iterated over, we first get its length in the format: {'length': <VALUE_OF_LENGTH>} followed by the width {width: <VALUE_OF_WIDTH>}
+
+Answer: 
+an example:
+![Custom Classes in Python](https://github.com/user-attachments/assets/8bf223aa-84c1-4cc4-b8e3-57aba8de337b)
