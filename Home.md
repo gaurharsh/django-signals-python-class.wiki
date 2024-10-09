@@ -22,9 +22,10 @@ an example:
 
 Answer:
 
-Yes, by default, Django signals run in the same thread as the code that sends them. Both the signal and the caller share the same thread, which means they execute in the same flow of execution. You can verify this by checking the thread ID in both the main process and the signal handler.
+* Yes, by default, Django signals run in the same thread as the code that sends them. Both the signal and the caller share the same thread, which means they execute in the same flow of execution. You can verify this by checking the thread ID in both the main process and the signal handler.
 
 an example:
+
 ![Do Django signals run in the same thread as the caller](https://github.com/user-attachments/assets/ec862ba7-1730-4003-a0c3-0baf6b3b0c05)
 
 If you run this code, you'll notice that the thread IDs are the same, meaning the signal and the main process share the same thread.
@@ -34,7 +35,7 @@ If you run this code, you'll notice that the thread IDs are the same, meaning th
 
 Answer:
 
-Yes, Django signals run within the same database transaction as the code that sends them. This means that if a signal handler throws an exception, the transaction that triggered the signal will roll back, and no changes will be saved to the database.
+* Yes, Django signals run within the same database transaction as the code that sends them. This means that if a signal handler throws an exception, the transaction that triggered the signal will roll back, and no changes will be saved to the database.
 
 an example:
 
